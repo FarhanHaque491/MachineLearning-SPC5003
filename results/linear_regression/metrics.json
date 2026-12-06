@@ -1,0 +1,28 @@
+{
+  "final_train_cost": 2.032274795264385,
+  "final_val_cost": 1.7719275371759409,
+  "train_mse": 4.06454959052877,
+  "val_mse": 3.5438550743518817,
+  "test_mse": 4.604647022896041,
+  "test_rmse": 2.1458441282851934,
+  "test_r2": 0.9492628987610298,
+  "noise_variance": 4.0,
+  "learned_weights": {
+    "avg_temperature_C": -0.4024365540390094,
+    "charge_cycles": -0.029984483607613535,
+    "screen_hours_per_day": -1.5288356616965404,
+    "intercept": 100.1386612404637
+  },
+  "exact_least_squares": {
+    "avg_temperature_C": -0.40243655403906753,
+    "charge_cycles": -0.029984483607626566,
+    "screen_hours_per_day": -1.5288356616968655,
+    "intercept": 100.13866124046943
+  },
+  "true_weights": {
+    "intercept": 100.0,
+    "avg_temperature_C": -0.4,
+    "charge_cycles": -0.03,
+    "screen_hours_per_day": -1.5
+  }
+}
